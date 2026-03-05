@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>💌 Cerita Cinta</title>
+    <title>💌 ถึงคนพิเศษ</title>
     <link
       href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Noto+Serif+Thai:wght@300;400;600&display=swap"
       rel="stylesheet"
@@ -948,29 +948,29 @@
 
       <!-- COUNTDOWN -->
       <section class="section">
-        <span class="section-label">นับถอยหลังสู่</span>
-        <h2 class="section-title" id="event-title">วันสำคัญของเรา</h2>
+        <span class="section-label">Menghitung mundur ke...</span>
+        <h2 class="section-title" id="event-title">Hari penting kita</h2>
 
         <div class="countdown-grid">
           <div class="cd-card">
             <span class="cd-num" id="cd-days">00</span>
-            <span class="cd-label">วัน</span>
+            <span class="cd-label">HARI</span>
           </div>
           <div class="cd-card">
             <span class="cd-num" id="cd-hours">00</span>
-            <span class="cd-label">ชั่วโมง</span>
+            <span class="cd-label">JAM</span>
           </div>
           <div class="cd-card">
             <span class="cd-num" id="cd-mins">00</span>
-            <span class="cd-label">นาที</span>
+            <span class="cd-label">MENIT</span>
           </div>
           <div class="cd-card">
             <span class="cd-num" id="cd-secs">00</span>
-            <span class="cd-label">วินาที</span>
+            <span class="cd-label">DETIK</span>
           </div>
         </div>
         <p class="countdown-desc" id="countdown-desc">
-          ⏳ ตั้งวันที่สำคัญด้านล่างเลยนะ
+          ⏳ Menghitung mundur...
         </p>
 
         <div class="date-picker-wrap">
@@ -978,10 +978,12 @@
             type="text"
             class="date-input"
             id="event-name-input"
-            placeholder="ชื่อวันสำคัญ เช่น วันเกิดของเธอ"
+            placeholder="Nama hari spesial, contoh: Hari jadi"
           />
           <input type="date" class="date-input" id="target-date" />
-          <button class="set-btn" onclick="setCountdown()">ตั้งเวลา 💖</button>
+          <button class="set-btn" onclick="setCountdown()">
+            Atur waktu 💖
+          </button>
         </div>
       </section>
 
@@ -989,39 +991,36 @@
 
       <!-- LOVE LETTER -->
       <section class="section letter-bg">
-        <span class="section-label">จดหมายจากหัวใจ</span>
-        <h2 class="section-title">ที่รัก...</h2>
+        <span class="section-label">Surat dari hati yang tulus</span>
+        <h2 class="section-title">Sayang...</h2>
 
         <div class="letter-card">
           <p class="letter-text" id="letter-text">
-            เธอรู้ไหมว่า ทุกครั้งที่ฉันเห็นรอยยิ้มของเธอ
-            หัวใจฉันมันเต้นเร็วขึ้นทุกที ฉันอยากให้เธอรู้ว่า
-            เธอคือเหตุผลที่ฉันตื่นนอนขึ้นมาทุกวันด้วยความสุข
-            ขอบคุณที่เธอเลือกฉัน และขอบคุณที่ยังอยู่ข้างๆ กันนะ รักเธอเสมอ ✨
+            Aku benar-benar berniat mencintaimu dengan sepenuh hati, sayang.
+            Sejak hari pertama aku sudah tulus mencintaimu. ✨
           </p>
-          <p class="letter-sig" id="letter-sig">— จากฉัน ด้วยรัก 💗</p>
+          <p class="letter-sig" id="letter-sig">— dari orang yang cantik 💗</p>
         </div>
 
         <!-- EDIT PANEL -->
         <div class="edit-panel">
           <div class="edit-row">
-            <label>✏️ แก้ไขข้อความในจดหมาย</label>
+            <label>✏️ Mengedit isi surat</label>
             <textarea id="letter-input">
-เธอรู้ไหมว่า ทุกครั้งที่ฉันเห็นรอยยิ้มของเธอ
-หัวใจฉันมันเต้นเร็วขึ้นทุกที
-
-ฉันอยากให้เธอรู้ว่า เธอคือเหตุผลที่ฉันตื่นนอนขึ้นมาทุกวันด้วยความสุข
-ขอบคุณที่เธอเลือกฉัน และขอบคุณที่ยังอยู่ข้างๆ กันนะ
-
-รักเธอเสมอ ✨</textarea
+Aku benar-benar berniat mencintaimu dengan sepenuh hati, sayang.
+Sejak hari pertama aku sudah tulus mencintaimu.✨</textarea
             >
           </div>
           <div class="edit-row">
-            <label>💌 ลายเซ็น / ชื่อของเธอ</label>
-            <input type="text" id="sig-input" value="— จากฉัน ด้วยรัก 💗" />
+            <label>💌 Tulis namamu di bawah</label>
+            <input
+              type="text"
+              id="sig-input"
+              value="— dari orang yang cantik 💗"
+            />
           </div>
           <div class="edit-row">
-            <label>💕 ข้อความหัวใจหลัก</label>
+            <label>💕 Pesan utama</label>
             <input
               type="text"
               id="title-input"
@@ -1029,12 +1028,14 @@
             />
           </div>
           <div style="margin-top: 16px">
-            <button class="set-btn" onclick="applyEdits()">บันทึก 💾</button>
+            <button class="set-btn" onclick="applyEdits()">Catatan 💾</button>
           </div>
         </div>
       </section>
 
-      <footer>สร้างด้วยรัก &nbsp;💕&nbsp; เพื่อคนพิเศษของฉัน</footer>
+      <footer>
+        Dibuat dengan cinta &nbsp;💕&nbsp; Untuk seseorang yang spesial bagiku
+      </footer>
     </div>
 
     <!-- AUDIO: gentle piano melody using Web Audio API -->
@@ -1119,7 +1120,7 @@
         targetDate = new Date(d);
         if (name) document.getElementById("event-title").textContent = name;
         document.getElementById("countdown-desc").textContent =
-          "💖 นับถอยหลัง...";
+          "💖 Menghitung mundur...";
         if (cdInterval) clearInterval(cdInterval);
         cdInterval = setInterval(updateCountdown, 1000);
         updateCountdown();
@@ -1135,7 +1136,7 @@
           document.getElementById("cd-mins").textContent = "🎉";
           document.getElementById("cd-secs").textContent = "🎉";
           document.getElementById("countdown-desc").textContent =
-            "🎊 ถึงวันสำคัญแล้ว! ยินดีด้วยนะ 🎉";
+            "🎊 Hari spesialnya sudah tiba! Selamat ya! 🎉";
           clearInterval(cdInterval);
           return;
         }
@@ -1198,12 +1199,13 @@
         setTimeout(() => h.remove(), 2000);
       }
 
-      // ---- SET DEFAULT DATE (7 days from now) ----
-      const def = new Date();
-      def.setDate(def.getDate() + 7);
-      document.getElementById("target-date").value = def
-        .toISOString()
-        .split("T")[0];
+      // ---- SET DEFAULT DATE & AUTO START COUNTDOWN ----
+      const def = new Date("2026-03-14");
+      document.getElementById("target-date").value = "2026-03-14";
+      // Auto-start countdown immediately
+      targetDate = def;
+      cdInterval = setInterval(updateCountdown, 1000);
+      updateCountdown();
     </script>
   </body>
 </html>
